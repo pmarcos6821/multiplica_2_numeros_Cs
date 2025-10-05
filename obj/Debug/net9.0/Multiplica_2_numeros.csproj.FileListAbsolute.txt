@@ -1,0 +1,14 @@
+D:\Projetos\C#\Multiplica_2_numeros\bin\Debug\net9.0\Multiplica_2_numeros.exe
+D:\Projetos\C#\Multiplica_2_numeros\bin\Debug\net9.0\Multiplica_2_numeros.deps.json
+D:\Projetos\C#\Multiplica_2_numeros\bin\Debug\net9.0\Multiplica_2_numeros.runtimeconfig.json
+D:\Projetos\C#\Multiplica_2_numeros\bin\Debug\net9.0\Multiplica_2_numeros.dll
+D:\Projetos\C#\Multiplica_2_numeros\bin\Debug\net9.0\Multiplica_2_numeros.pdb
+D:\Projetos\C#\Multiplica_2_numeros\obj\Debug\net9.0\Multiplica_2_numeros.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projetos\C#\Multiplica_2_numeros\obj\Debug\net9.0\Multiplica_2_numeros.AssemblyInfoInputs.cache
+D:\Projetos\C#\Multiplica_2_numeros\obj\Debug\net9.0\Multiplica_2_numeros.AssemblyInfo.cs
+D:\Projetos\C#\Multiplica_2_numeros\obj\Debug\net9.0\Multiplica_2_numeros.csproj.CoreCompileInputs.cache
+D:\Projetos\C#\Multiplica_2_numeros\obj\Debug\net9.0\Multiplica_2_numeros.dll
+D:\Projetos\C#\Multiplica_2_numeros\obj\Debug\net9.0\refint\Multiplica_2_numeros.dll
+D:\Projetos\C#\Multiplica_2_numeros\obj\Debug\net9.0\Multiplica_2_numeros.pdb
+D:\Projetos\C#\Multiplica_2_numeros\obj\Debug\net9.0\Multiplica_2_numeros.genruntimeconfig.cache
+D:\Projetos\C#\Multiplica_2_numeros\obj\Debug\net9.0\ref\Multiplica_2_numeros.dll
